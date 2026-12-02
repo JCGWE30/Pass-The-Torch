@@ -1,0 +1,9 @@
+name: PassTorch
+description: $description
+version: '${version}'
+
+main: org.mruranium4.passTorch.PassTorch
+api-version: '26.3'
+load: POSTWORLD
+
+authors: [ MrUranium4 ]
